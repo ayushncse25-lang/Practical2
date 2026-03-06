@@ -1,0 +1,31 @@
+<html>
+<head>
+<title>my site</title>
+</head>
+
+<body bgcolor="blue">
+
+<h1 align="center">Welcome to my site</h1>
+
+<p style="color:white;">
+This paragraph is about tags
+</p>
+
+<h2>Name Ayush Nair</h2>
+
+<h3>Roll no: CS25079</h3>
+
+<h6>HTML is very easy</h6>
+
+<ul>
+<li>Note</li> Always close tags.
+</ul>
+
+<hr>
+
+<footer>
+<p>Thankyou for visiting</p>
+</footer>
+
+</body>
+</html>
